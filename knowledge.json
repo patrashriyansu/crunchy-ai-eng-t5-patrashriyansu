@@ -1,0 +1,170 @@
+[
+  {
+    "id": "base64.b64encode",
+    "text": "Encode the bytes-like object s using Base64 and return a bytes object."
+  },
+  {
+    "id": "base64.b64decode",
+    "text": "Decode the Base64 encoded bytes-like object or ASCII string s."
+  },
+  {
+    "id": "collections.Counter",
+    "text": "Dict subclass for counting hashable items.  Sometimes called a bag\nor multiset.  Elements are stored as dictionary keys and their counts\nare stored as dictionary values."
+  },
+  {
+    "id": "collections.deque",
+    "text": "A list-like sequence optimized for data accesses near its endpoints."
+  },
+  {
+    "id": "datetime.date",
+    "text": "date(year, month, day) --> date object"
+  },
+  {
+    "id": "datetime.datetime",
+    "text": "datetime(year, month, day[, hour[, minute[, second[, microsecond[,tzinfo]]]]])"
+  },
+  {
+    "id": "datetime.timedelta",
+    "text": "Difference between two datetime values."
+  },
+  {
+    "id": "functools.cache",
+    "text": "Simple lightweight unbounded cache.  Sometimes called \"memoize\"."
+  },
+  {
+    "id": "functools.lru_cache",
+    "text": "Least-recently-used cache decorator."
+  },
+  {
+    "id": "hashlib.sha256",
+    "text": "Returns a sha256 hash object; optionally initialized with a string"
+  },
+  {
+    "id": "hashlib.sha512",
+    "text": "Returns a sha512 hash object; optionally initialized with a string"
+  },
+  {
+    "id": "hashlib.md5",
+    "text": "Returns a md5 hash object; optionally initialized with a string"
+  },
+  {
+    "id": "heapq.heappop",
+    "text": "Pop the smallest item off the heap, maintaining the heap invariant."
+  },
+  {
+    "id": "heapq.heappush",
+    "text": "Push item onto heap, maintaining the heap invariant."
+  },
+  {
+    "id": "itertools.pairwise",
+    "text": "Return an iterator of overlapping pairs taken from the input iterator."
+  },
+  {
+    "id": "itertools.chain",
+    "text": "Return a chain object whose .__next__() method returns elements from the\nfirst iterable until it is exhausted, then elements from the next\niterable, until all of the iterables are exhausted."
+  },
+  {
+    "id": "json.dumps",
+    "text": "Serialize ``obj`` to a JSON formatted ``str``."
+  },
+  {
+    "id": "json.loads",
+    "text": "Deserialize ``s`` (a ``str``, ``bytes`` or ``bytearray`` instance\ncontaining a JSON document) to a Python object."
+  },
+  {
+    "id": "json.dump",
+    "text": "Serialize ``obj`` as a JSON formatted stream to ``fp`` (a\n``.write()``-supporting file-like object)."
+  },
+  {
+    "id": "json.load",
+    "text": "Deserialize ``fp`` (a ``.read()``-supporting file-like object containing\na JSON document) to a Python object."
+  },
+  {
+    "id": "math.sqrt",
+    "text": "Return the square root of x."
+  },
+  {
+    "id": "math.floor",
+    "text": "Return the floor of x as an Integral."
+  },
+  {
+    "id": "math.ceil",
+    "text": "Return the ceiling of x as an Integral."
+  },
+  {
+    "id": "pathlib.Path",
+    "text": "PurePath subclass that can make system calls."
+  },
+  {
+    "id": "pathlib.PurePath",
+    "text": "Base class for manipulating paths without I/O."
+  },
+  {
+    "id": "random.choice",
+    "text": "Choose a random element from a non-empty sequence."
+  },
+  {
+    "id": "random.shuffle",
+    "text": "Shuffle list x in place, and return None."
+  },
+  {
+    "id": "random.sample",
+    "text": "Chooses k unique random elements from a population sequence."
+  },
+  {
+    "id": "re.compile",
+    "text": "Compile a regular expression pattern, returning a Pattern object."
+  },
+  {
+    "id": "re.search",
+    "text": "Scan through string looking for a match to the pattern, returning\na Match object, or None if no match was found."
+  },
+  {
+    "id": "re.match",
+    "text": "Try to apply the pattern at the start of the string, returning\na Match object, or None if no match was found."
+  },
+  {
+    "id": "shutil.copy2",
+    "text": "Copy data and metadata. Return the file's destination."
+  },
+  {
+    "id": "shutil.copy",
+    "text": "Copy data and mode bits (\"cp src dst\"). Return the file's destination."
+  },
+  {
+    "id": "statistics.mean",
+    "text": "Return the sample arithmetic mean of data."
+  },
+  {
+    "id": "statistics.median",
+    "text": "Return the median (middle value) of numeric data."
+  },
+  {
+    "id": "statistics.mode",
+    "text": "Return the most common data point from discrete or nominal data."
+  },
+  {
+    "id": "tempfile.TemporaryDirectory",
+    "text": "Create and return a temporary directory.  This has the same\nbehavior as mkdtemp but can be used as a context manager.  For\nexample:"
+  },
+  {
+    "id": "tempfile.NamedTemporaryFile",
+    "text": "Create and return a temporary file.\nArguments:\n'prefix', 'suffix', 'dir' -- as for mkstemp.\n'mode' -- the mode argument to io.open (default \"w+b\").\n'buffering' -- the buffer size argument to io.open (default -1).\n'encoding' -- the encoding argument to io.open (default None)\n'newline' -- the newline argument to io.open (default None)\n'delete' -- whether the file is automatically deleted (default True).\n'delete_on_close' -- if 'delete', whether the file is deleted on close\n   (default True) or otherwise either on context manager exit\n   (if context manager was used) or on object finalization. .\n'errors' -- the errors argument to io.open (defaul"
+  },
+  {
+    "id": "urllib.parse.urlsplit",
+    "text": "Parse a URL into 5 components:\n<scheme>://<netloc>/<path>?<query>#<fragment>"
+  },
+  {
+    "id": "urllib.parse.urlparse",
+    "text": "Parse a URL into 6 components:\n<scheme>://<netloc>/<path>;<params>?<query>#<fragment>"
+  },
+  {
+    "id": "uuid.uuid4",
+    "text": "Generate a random UUID."
+  },
+  {
+    "id": "uuid.uuid5",
+    "text": "Generate a UUID from the SHA-1 hash of a namespace UUID and a name."
+  }
+]
