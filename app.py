@@ -22,7 +22,12 @@ class ReferenceModel:
         self.matrix=self.vectorizer.fit_transform([r["id"].replace("."," ")+" "+r["text"] for r in ROWS])
 
     def predict(self, question):
-        scores=(self.matrix @ self.vectorizer.transform([question]).T).toarray().ravel()
+        # Match common API descriptions to the terminology in the documentation.
+        words=set(re.findall(r"[a-z0-9_]+",question.lower()))
+        aliases={"parse":"loads deserialize decode","parses":"loads deserialize decode",
+                 "parsing":"loads deserialize decode","serialize":"dumps encode"}
+        expanded=question+" "+" ".join(aliases[w] for w in words if w in aliases)
+        scores=(self.matrix @ self.vectorizer.transform([expanded]).T).toarray().ravel()
         i=int(scores.argmax())
         if scores[i] < .12:
             return None

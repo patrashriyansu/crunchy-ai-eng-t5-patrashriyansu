@@ -9,6 +9,7 @@ def test_reference_questions():
     for q,source in [("json loads parse string","json.loads"),("hashlib sha256 hash","hashlib.sha256"),
                      ("statistics mean arithmetic average","statistics.mean")]:
         assert answer(q)["source"]==source
+    assert answer("Which JSON function parses a string?")["source"]=="json.loads"
 
 
 def test_guardrails():

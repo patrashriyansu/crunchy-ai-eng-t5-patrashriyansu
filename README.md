@@ -27,3 +27,7 @@ The server returns a refusal when the question fails its checks. The model uses 
 4. Run `pytest -q` to check guardrails and the load budget.
 
 The GitHub Actions workflow runs the same tests on changes.
+
+## Deployment
+
+[Open the public demo](https://crunchy-ai-eng-t5-patrashriyansu.onrender.com)
